@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "Ninnja10563/Fluxion-Browser",
-  "generatedAt": "2026-12-27T05:53:34.128Z",
-  "expiresAt": "2026-12-28T05:53:34.128Z",
+  "generatedAt": "2026-12-27T13:27:55.868Z",
+  "expiresAt": "2026-12-28T13:27:55.868Z",
   "releases": [
     {
       "id": 413246362,
@@ -30,7 +30,7 @@
         }
       ],
       "sourceCommit": "c2c6d1c381f52408b2a9139ca71b378ba8ade9b2",
-      "verifiedAt": "2026-12-27T05:53:33.231Z"
+      "verifiedAt": "2026-12-27T13:27:54.889Z"
     }
   ]
 }
